@@ -1,6 +1,6 @@
 # Spatial GTAP-seq
 
-### Tumor heterogeneity revealed by Spatial GTAP-seq
+### Tumor heterogeneity revealed by spatial four-omics sequencing
 
 Spatial GTAP-seq is a spatial four-omics platform that jointly profiles genome-wide genomic DNA, chromatin accessibility (ATAC), gene expression (RNA), and a targeted panel of proteins (ADT) in the **same tissue section**. The approach links clonal genomic architecture with regulatory states, transcriptional programs, protein abundance and spatial tissue organization.
 

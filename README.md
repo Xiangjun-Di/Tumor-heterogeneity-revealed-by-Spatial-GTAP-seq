@@ -79,7 +79,9 @@ Sequencing reads (FASTQ) + reference genomes + barcode resources
 
 Sequencing data associated with this study are deposited under GEO accession **[GSE352237](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352237)**. Availability is subject to the accession's release status. Large FASTQ, BAM and R object files are not included in this code repository.
 
+## License
 
+The custom scripts developed for this study are released under the MIT License. Third-party software packages are subject to their respective licenses. See the [LICENSE](LICENSE) file for details.
 
 
 

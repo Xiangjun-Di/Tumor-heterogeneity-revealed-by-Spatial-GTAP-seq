@@ -100,6 +100,12 @@ computational workflows consist of custom scripts and established
 bioinformatics tools. The principal software dependencies and their 
 versions recorded from the analysis environments are listed below.
 
+Once the required software dependencies have been installed,
+the scripts can be executed directly.
+
+The total setup time depends on the existing software environment,
+hardware configuration, and internet connection.
+
 #### Genomic DNA data processing
 
 | Software | Version |

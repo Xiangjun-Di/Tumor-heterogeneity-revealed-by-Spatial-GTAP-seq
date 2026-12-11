@@ -210,7 +210,7 @@ hardware configuration, and internet connection.
 
 ## Data availability
 
-Sequencing data associated with this study are deposited under GEO accession **[GSE352237](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352237)**. Availability is subject to the accession's release status. Large FASTQ, BAM and R object files are not included in this code repository.
+Sequencing data associated with this study are deposited under GEO accession **[GSE352237](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352237)**. Availability is subject to the accession's release status. 
 
 ## License
 

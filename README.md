@@ -72,7 +72,8 @@ Sequencing reads (FASTQ) + reference genomes + barcode resources
 ├── Protein/
 │   ├── Upstream/
 │   └── visualization/
-├── Applications/                               
+├── Applications/
+├── example/                              
 ```
 
 ## System requirements

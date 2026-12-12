@@ -20,3 +20,6 @@ All sequencing data are provided as gzip-compressed paired-end FASTQ files.
 | --- | --- | --- |
 | DNA | GENOEMBY_1.fq.gz | GENOEMBY_2.fq.gz |
 
+The demo FASTQ files can be downloaded from the 
+[GitHub Releases](../../releases/tag/demo-v1.0).
+

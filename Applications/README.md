@@ -9,4 +9,3 @@ Scripts are grouped by manuscript figure and correspond to distinct biological c
 | [`Figure4/`](Figure4/README.md) | Sankey / annotation correspondence visualization |
 | [`Figure5/`](Figure5/README.md) | Cross-modality chromosome/region line plots |
 
-Figure numbering follows the supplied repository and may need updating if the final manuscript figures change. Scripts may require intermediate R objects, BAMs, reference genomes and metadata that are not part of the repository.
